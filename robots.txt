@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.servisacbanyuwangi.my.id/sitemap.xml

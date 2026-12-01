@@ -1,0 +1,10 @@
+UPLOAD KE GITHUB PAGES
+1. Masuk ke root repository lokal: cd ~/Unduhan/NAMA-REPOSITORY
+2. Cek branch: git branch --show-current
+3. Sinkronkan: git pull --rebase origin master (ganti master sesuai branch Pages bila berbeda).
+4. Ekstrak ZIP ke root repository, jangan ke subfolder tambahan.
+5. Pastikan index.html, CNAME, robots.txt, sitemap.xml berada di root.
+6. git add .
+7. git commit -m "Build Nanda Teknik AC Banyuwangi website"
+8. git push origin master
+Jangan gunakan git push --force dan jangan menghapus folder .git.
